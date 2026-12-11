@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.22)
-project("plasma-current-wallpaper")
+project("plasma-wallpaper-sync")
 option(INSTALL_PLASMOID "Install plasmoid" ON)
 option(PACKAGE_PLASMOID "Package plasmoid" OFF)
 option(BUILD_HELPER "Build the login screen wallpaper helper" ON)
