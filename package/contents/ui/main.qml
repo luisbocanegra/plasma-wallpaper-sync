@@ -14,9 +14,9 @@ PlasmoidItem {
     readonly property bool isActive: ActiveSync.activeId === Plasmoid.id
     readonly property int activeId: Plasmoid.configuration.activeId
     readonly property bool isEnabled: Plasmoid.configuration.isEnabled && isActive
-    readonly property bool syncAllScreens: Plasmoid.configuration.syncAllScreens
-    readonly property bool syncLockScreen: Plasmoid.configuration.syncLockScreen
-    readonly property bool syncLoginScreen: Plasmoid.configuration.syncLoginScreen
+    readonly property bool syncAllScreens: Plasmoid.configuration.syncAllScreens && isEnabled
+    readonly property bool syncLockScreen: Plasmoid.configuration.syncLockScreen && isEnabled
+    readonly property bool syncLoginScreen: Plasmoid.configuration.syncLoginScreen && isEnabled
     readonly property var wallpaperItem: Plasmoid.containment?.wallpaperGraphicsObject ?? null
     readonly property var wallpaperConfig: wallpaperItem?.configuration ?? null
     readonly property bool canExpand: root.hasErrors || !root.isActive || !root.onDesktop
